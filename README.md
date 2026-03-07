@@ -16,7 +16,7 @@
 ## 📦 Installation
 
 ```bash
-git clone https://github.com/dharmik2104/vulnscanx.git
+git clone https://github.com/Akshatraja/Same-Vulnscanx
 cd vulnscanx
 python3 -m venv venv
 source venv/bin/activate
